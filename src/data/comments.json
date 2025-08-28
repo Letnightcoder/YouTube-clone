@@ -1,0 +1,69 @@
+[
+  {
+    "id": "1",
+    "videoId": "dQw4w9WgXcQ",
+    "author": "MusicLover2023",
+    "content": "This song never gets old! Still listening in 2024 🎵",
+    "timestamp": "2024-01-15T10:30:00Z",
+    "likes": 1205,
+    "replies": [
+      {
+        "id": "1-1",
+        "author": "RetroFan80s",
+        "content": "Totally agree! Rick Astley is a legend",
+        "timestamp": "2024-01-15T11:15:00Z",
+        "likes": 89
+      },
+      {
+        "id": "1-2",
+        "author": "ClassicHits",
+        "content": "The 80s had the best music, hands down",
+        "timestamp": "2024-01-15T12:45:00Z",
+        "likes": 156
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "videoId": "dQw4w9WgXcQ",
+    "author": "NostalgiaTrip",
+    "content": "Who else got rickrolled here? 😂",
+    "timestamp": "2024-01-14T15:20:00Z",
+    "likes": 2341,
+    "replies": [
+      {
+        "id": "2-1",
+        "author": "TrolledAgain",
+        "content": "Every single time! But I'm not even mad",
+        "timestamp": "2024-01-14T16:00:00Z",
+        "likes": 445
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "videoId": "9bZkp7q19f0",
+    "author": "KPopForever",
+    "content": "This was the song that introduced me to Korean culture! 🇰🇷",
+    "timestamp": "2024-01-13T09:45:00Z",
+    "likes": 892,
+    "replies": []
+  },
+  {
+    "id": "4",
+    "videoId": "kJQP7kiw5Fk",
+    "author": "LatinMusicFan",
+    "content": "Despacito is a masterpiece! Luis Fonsi and Daddy Yankee killed it 🔥",
+    "timestamp": "2024-01-12T14:30:00Z",
+    "likes": 1567,
+    "replies": [
+      {
+        "id": "4-1",
+        "author": "ReggaetonLover",
+        "content": "This song put reggaeton on the global map!",
+        "timestamp": "2024-01-12T15:15:00Z",
+        "likes": 298
+      }
+    ]
+  }
+]
